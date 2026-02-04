@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Document</title>
+    <style>
+        body{
+            background: rgb(240, 242, 245);
+            margin: 0;
+            padding: 0;
+        }
+        .container{
+            display: grid;
+            grid-template-columns:1fr 3fr;
+            grid-template-rows: auto 1fr auto;
+        }
+        .header{
+            grid-column-start:1;
+            grid-column-end: 5;
+            grid-row: 1;
+            margin-top: 0%;
+        }
+        h1{
+            background-color: rgb(16, 22, 27);
+            color: #f1f1f1;
+            text-align: center  ;
+            padding: 18px;
+            margin:0;
+        }
+        .nav-sidebar{
+            grid-row-start: 1;
+            grid-row-end: 2;
+            grid-row:2;
+
+        }
+        .sidebar a{
+            display: block;
+            text-decoration: none;
+            color: #f1f1f1;
+            font-weight: bold;
+            padding: 12px 6px;
+            border-radius: 4px;
+        }
+        .sidebar a:hover{
+            background-color: rgba(255, 255, 255, 0.2);
+            color: #ffffff;
+        }
+        .sidebar ul{
+            width: 60%;
+            height: 100%;
+            background-color: rgb(45, 62, 80);
+            margin-top: 0;
+            list-style: none;
+            padding-top: 20px;
+        }
+        .sidebar li{
+            padding: 15px;
+            margin-top: 6px;
+            margin-bottom: 3px;
+            margin-left: 0%;
+            margin-right: 10%;
+            text-align: center;
+        }
+        .content{
+            grid-column-start: 2;
+            grid-column-end: 5;
+            grid-row: 2;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            padding: 20px;
+            height: 70vh;
+            width: 95%;
+            box-shadow: blue;
+        }
+        h3{
+            text-align: center;
+
+        }
+        .image-content{
+           display: inline-block;
+           width: 200px;
+           height: 150px;
+           margin: 10px;
+           object-fit: cover;
+        }
+        .footer{
+            grid-column-start: 1;
+            grid-column-end: 5;
+            grid-row: 3;
+        }
+        h4{
+            background-color: rgb(16, 22, 27);
+            color: #f1f1f1;
+            text-align: center;
+            padding: 25px;
+            margin-bottom: 0px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>𝙼𝚢 𝙸𝚗𝚏𝚘𝚛𝚖𝚊𝚝𝚒𝚘𝚗</h1>
+        </div>
+        <nav class="sidebar">
+            <ul>
+                <li><a href="index"><i class="fa-solid fa-paint-brush"></i> Hobbies</a></li>
+                <li><a href="friend.html"><i class="fa-solid fa-user-friends"></i> Friend</a></li>
+                <li><a href=""><i class="fa-solid fa-utensils"></i> Favorite food</a></li>
+                <li><a href=""><i class="fa-solid fa-heart"></i> LOML</a></li>
+                <li><a href=""><i class="fa-solid fa-users"></i> My Family</a></li>
+            </ul>
+        </nav>
+        <div class="content">
+            <h3>📌 MY HOBBIES</h3>
+
+            <img src="playing.jpg" alt="image-content" class="image-content">
+            <img src="bdmntn.jpg" alt="image-content" class="image-content">
+            <img src="sleep.jpg" alt="image-content" class="image-content">
+            <img src="scroll.jpg" alt="image-content" class="image-content">
+            <img src="ml.webp" alt="image-content" class="image-content">
+            <img src="watch.jpg" alt="image-content" class="image-content">
+        </div>
+        <div class="footer">
+            <h4>@I'm Jojo Kalim Thank you</h4>
+        </div>
+    </div>
+</body>
+</html>
